@@ -1,0 +1,37 @@
+C:\Users\kalas\OneDrive\Рабочий стол\Разработка кода ИС с Матысик\ИС Raffine\ИС Raffine\bin\Debug\ИС Raffine.exe.config
+C:\Users\kalas\OneDrive\Рабочий стол\Разработка кода ИС с Матысик\ИС Raffine\ИС Raffine\bin\Debug\ИС Raffine.exe
+C:\Users\kalas\OneDrive\Рабочий стол\Разработка кода ИС с Матысик\ИС Raffine\ИС Raffine\bin\Debug\ИС Raffine.pdb
+C:\Users\kalas\OneDrive\Рабочий стол\Разработка кода ИС с Матысик\ИС Raffine\ИС Raffine\obj\Debug\ИС Raffine.csproj.AssemblyReference.cache
+C:\Users\kalas\OneDrive\Рабочий стол\Разработка кода ИС с Матысик\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormPattern.resources
+C:\Users\kalas\OneDrive\Рабочий стол\Разработка кода ИС с Матысик\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.Properties.Resources.resources
+C:\Users\kalas\OneDrive\Рабочий стол\Разработка кода ИС с Матысик\ИС Raffine\ИС Raffine\obj\Debug\ИС Raffine.csproj.GenerateResource.cache
+C:\Users\kalas\OneDrive\Рабочий стол\Разработка кода ИС с Матысик\ИС Raffine\ИС Raffine\obj\Debug\ИС Raffine.csproj.CoreCompileInputs.cache
+C:\Users\kalas\OneDrive\Рабочий стол\Разработка кода ИС с Матысик\ИС Raffine\ИС Raffine\obj\Debug\ИС Raffine.exe
+C:\Users\kalas\OneDrive\Рабочий стол\Разработка кода ИС с Матысик\ИС Raffine\ИС Raffine\obj\Debug\ИС Raffine.pdb
+C:\Users\kalas\OneDrive\Рабочий стол\Разработка кода ИС с Матысик\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormAutorization.resources
+C:\Users\kalas\OneDrive\Рабочий стол\Разработка кода ИС с Матысик\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormViewAllOrders.resources
+C:\Users\kalas\OneDrive\Рабочий стол\Разработка кода ИС с Матысик\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormMainManagerMenu.resources
+C:\Users\kalas\OneDrive\Рабочий стол\Разработка кода ИС с Матысик\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormMainAdminMenu.resources
+C:\Users\kalas\OneDrive\Рабочий стол\Разработка кода ИС с Матысик\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormViewAllClients.resources
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\bin\Debug\ИС Raffine.exe.config
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\bin\Debug\ИС Raffine.exe
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\bin\Debug\ИС Raffine.pdb
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС Raffine.csproj.AssemblyReference.cache
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormAutorization.resources
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormMainAdminMenu.resources
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormMainManagerMenu.resources
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormViewAllClients.resources
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormViewAllOrders.resources
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.Properties.Resources.resources
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС Raffine.csproj.GenerateResource.cache
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС Raffine.csproj.CoreCompileInputs.cache
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС Raffine.exe
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС Raffine.pdb
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormViewAllEmployees.resources
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormEmployeeAccount.resources
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormOrder.resources
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormClientAccount.resources
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС Raffine.csproj.ResolveComReference.cache
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormProduct.resources
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormViewAllProducts.resources
+C:\Users\kalas\OneDrive\Рабочий стол\КУРСАЧ\ИС Raffine\ИС Raffine\obj\Debug\ИС_Raffine.FormChart.resources

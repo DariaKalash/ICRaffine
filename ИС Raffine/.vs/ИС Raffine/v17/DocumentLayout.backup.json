@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kalas\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Kalashnikova\\\u0418\u0421 Raffine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD26C636-5854-40F5-8D9D-4A9EC467EBF6}|\u0418\u0421 Raffine\\\u0418\u0421 Raffine.csproj|c:\\users\\kalas\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\kalashnikova\\\u0438\u0441 raffine\\\u0438\u0441 raffine\\views\\formproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD26C636-5854-40F5-8D9D-4A9EC467EBF6}|\u0418\u0421 Raffine\\\u0418\u0421 Raffine.csproj|solutionrelative:\u0438\u0441 raffine\\views\\formproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD26C636-5854-40F5-8D9D-4A9EC467EBF6}|\u0418\u0421 Raffine\\\u0418\u0421 Raffine.csproj|C:\\Users\\kalas\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Kalashnikova\\\u0418\u0421 Raffine\\\u0438\u0441 raffine\\views\\formorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD26C636-5854-40F5-8D9D-4A9EC467EBF6}|\u0418\u0421 Raffine\\\u0418\u0421 Raffine.csproj|solutionrelative:\u0438\u0441 raffine\\views\\formorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 54,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormOrder.cs",
+              "DocumentMoniker": "C:\\Users\\kalas\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Kalashnikova\\\u0418\u0421 Raffine\\\u0418\u0421 Raffine\\Views\\FormOrder.cs",
+              "RelativeDocumentMoniker": "\u0418\u0421 Raffine\\Views\\FormOrder.cs",
+              "ToolTip": "C:\\Users\\kalas\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Kalashnikova\\\u0418\u0421 Raffine\\\u0418\u0421 Raffine\\Views\\FormOrder.cs",
+              "RelativeToolTip": "\u0418\u0421 Raffine\\Views\\FormOrder.cs",
+              "ViewState": "AgIAAEYCAAAAAAAAAAAswGUCAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T10:51:01.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormProduct.cs",
+              "DocumentMoniker": "C:\\Users\\kalas\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Kalashnikova\\\u0418\u0421 Raffine\\\u0418\u0421 Raffine\\Views\\FormProduct.cs",
+              "RelativeDocumentMoniker": "\u0418\u0421 Raffine\\Views\\FormProduct.cs",
+              "ToolTip": "C:\\Users\\kalas\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Kalashnikova\\\u0418\u0421 Raffine\\\u0418\u0421 Raffine\\Views\\FormProduct.cs",
+              "RelativeToolTip": "\u0418\u0421 Raffine\\Views\\FormProduct.cs",
+              "ViewState": "AgIAANcAAAAAAAAAAADwvxABAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:22:55.856Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
